@@ -16,6 +16,7 @@ One important aspect here is, that if you have more rows or columns than you hav
 * grid-column & grid-row: Redefines the space this item needs (span 2, 2 / 3, span 2 / -1), Shorthand Method
 * grid-column-start & grid-column-end - Defines the start and end point as told by tracknumber (same for rows)
 * grid-area: defines the area place for this item
+* order: orders the items by numerical values, default order is 0
 
 ## Aligning stuff
 * Parent: justify content / align content: place-rows/cols stretch, center, [start], end, space-around, space-between
