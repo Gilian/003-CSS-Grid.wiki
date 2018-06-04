@@ -17,6 +17,13 @@ One important aspect here is, that if you have more rows or columns than you hav
 * grid-column-start & grid-column-end - Defines the start and end point as told by tracknumber (same for rows)
 * grid-area: defines the area place for this item
 
+## Aligning stuff
+* Parent: justify content / align content: place-rows/cols stretch, center, [start], end, space-around, space-between
+* Parent: justify item / align item / shortcut -> place-items: [stretch], centers, start, end the item
+* Child: justify self / align self: Text inside
+
+justfiy is for the x-axis and align for the y-axis
+
 ## Measurements
 * fr - You can use 1fr oder 2fr etc. to say "X of all parts"
 * auto - Will take up the space determined by the content
