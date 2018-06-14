@@ -10,8 +10,9 @@ Here i like to collect the most basic stuff you need to understand to use CSS-gr
 * grid-auto-columns: Takes values to represent the rows for the implicit grid 
 * grid-auto-flow: Takes not explicitly positioned elements and positions them row or column first 
   - Example: row / column
-* grid-template-area: Defines a template for the areas. Input is like spoken language "left content right"
+* grid-template-areas: Defines a template for the areas. Input is like spoken language "left content right"
   - Example: "sidebar content sidebar2", use multiple rows and tabs to indent it into a cluster
+  - Every line needs to start and end with quotation marks
 * grid-auto-flow [dense]: Changes the position of items and is used to fill gaps with maybe smaller columns that would fit, if available 
 
 One important aspect here is, that if you have more rows or columns than you have defined the rest will become _implictly_ defined
